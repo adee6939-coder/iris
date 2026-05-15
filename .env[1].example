@@ -1,0 +1,48 @@
+# Server
+PORT=5000
+NODE_ENV=development
+
+# JWT
+JWT_SECRET=your-super-secret-jwt-key-change-this
+
+# Stripe (Get from https://dashboard.stripe.com)
+STRIPE_SECRET_KEY=sk_test_your_stripe_secret_key
+STRIPE_PUBLISHABLE_KEY=pk_test_your_stripe_public_key
+STRIPE_WEBHOOK_SECRET=whsec_your_webhook_secret
+
+# Database (PostgreSQL)
+DB_HOST=localhost
+DB_PORT=5432
+DB_NAME=vault_db
+DB_USER=postgres
+DB_PASSWORD=your_password
+
+# MongoDB (Alternative)
+MONGODB_URI=mongodb+srv://username:password@cluster.mongodb.net/vault
+
+# Email (SendGrid or Nodemailer)
+SMTP_HOST=smtp.gmail.com
+SMTP_PORT=587
+SMTP_USER=your-email@gmail.com
+SMTP_PASSWORD=your-app-password
+ADMIN_EMAIL=admin@vault.com
+
+# File Storage (Cloudinary)
+CLOUDINARY_NAME=your_cloudinary_name
+CLOUDINARY_API_KEY=your_api_key
+CLOUDINARY_API_SECRET=your_api_secret
+
+# AWS S3 (Alternative file storage)
+AWS_ACCESS_KEY_ID=your_aws_key
+AWS_SECRET_ACCESS_KEY=your_aws_secret
+AWS_REGION=us-east-1
+AWS_BUCKET_NAME=vault-uploads
+
+# Redis (For caching & sessions)
+REDIS_URL=redis://localhost:6379
+
+# Frontend URL
+FRONTEND_URL=http://localhost:3000
+
+# Payment Webhook URL
+WEBHOOK_URL=http://localhost:5000/webhooks/stripe
